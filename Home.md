@@ -1,4 +1,4 @@
-Wiki for https://kevinwarrenlee.com
+Wiki for http://kevinwarrenlee.com
 
 Brainstorming what could be on this wiki:
 - Work
